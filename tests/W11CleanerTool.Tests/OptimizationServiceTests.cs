@@ -113,7 +113,7 @@ public sealed class OptimizationServiceTests : IDisposable
             Explanation = "Test",
             AfterValue = "Prestazioni elevate",
             IsSelected = true,
-            TargetKey = "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+            TargetKey = "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c", // gitleaks:allow
             ActionKind = ActionKind.PowerPlanChange,
             Metadata = new Dictionary<string, string> { ["OldGuid"] = "381b4222-f694-41f0-9685-ff5bb260df2e" },
         };
